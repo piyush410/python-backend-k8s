@@ -1,0 +1,4 @@
+{
+    "server_1": "localhost",
+    "check_items": ["disk", "uptime", "memory"]
+}
